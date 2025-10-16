@@ -23,9 +23,9 @@ def create_app():
     # Permit production origin and common local dev origins used by the frontend
     CORS(app,
       resources={r"*": {"origins": [
-        "https://mafefiber-production.up.railway.app",
-        "https://servidor-mafefiber-production.up.railway.app",
-        "https://mafefiber-web-production.up.railway.app/",
+        
+        "https://mafefiber-web-production.up.railway.app",
+        "https://mafefiber-server-production.up.railway.app",
         "http://localhost:4321",
         "http://127.0.0.1:4321",
         "http://localhost:3000",
